@@ -1,0 +1,362 @@
+[
+ {
+  "file": "p-factory.jpg",
+  "src": " -5.jpg",
+  "ref": "#01",
+  "desc": "明亮智能工厂车间，橙色天车与中央走道",
+  "module": "home",
+  "size": [
+   658,
+   987
+  ],
+  "kb": 118
+ },
+ {
+  "file": "p-warehouse.jpg",
+  "src": " -6.jpg",
+  "ref": "#02",
+  "desc": "仓储分拣输送线与货架",
+  "module": "a",
+  "size": [
+   736,
+   1308
+  ],
+  "kb": 197
+ },
+ {
+  "file": "p-precision.jpg",
+  "src": " -7.jpg",
+  "ref": "#03",
+  "desc": "精密加工主轴与黄色部件特写",
+  "module": "a",
+  "size": [
+   736,
+   1104
+  ],
+  "kb": 109
+ },
+ {
+  "file": "p-arm-line.jpg",
+  "src": " -9.jpg",
+  "ref": "#04",
+  "desc": "机械臂装配产线与托盘输送",
+  "module": "b",
+  "size": [
+   735,
+   1093
+  ],
+  "kb": 120
+ },
+ {
+  "file": "p-agv.jpg",
+  "src": "Automated Guided Vehicles (AGVs).jpg",
+  "ref": "#08",
+  "desc": "仓库 AGV 与叉车",
+  "module": "a",
+  "size": [
+   736,
+   736
+  ],
+  "kb": 105
+ },
+ {
+  "file": "p-darkstore.jpg",
+  "src": "Dark Store Automation.jpg",
+  "ref": "#09",
+  "desc": "暗仓 AGV 机器人与蓝色光带",
+  "module": "shared",
+  "size": [
+   736,
+   1097
+  ],
+  "kb": 150
+ },
+ {
+  "file": "p-digital.jpg",
+  "src": "Digital Manufacturing Solutions Powered by AI for Industrial Process Optimization.jpg",
+  "ref": "#10",
+  "desc": "智能工厂与橙色数字地面轨迹",
+  "module": "a",
+  "size": [
+   736,
+   1104
+  ],
+  "kb": 139
+ },
+ {
+  "file": "p-human-cobot.jpg",
+  "src": "clipboard-2026-12-05T10-24-40-611Z-210cecd4.jpg",
+  "ref": "#12 截屏2026-11-23 18.41.40",
+  "desc": "工程师与白色协作机械臂现场调试",
+  "module": "b",
+  "size": [
+   1292,
+   804
+  ],
+  "kb": 125
+ },
+ {
+  "file": "p-dual-arm.jpg",
+  "src": "clipboard-2026-12-05T10-24-40-611Z-adc9a931.jpg",
+  "ref": "#13 截屏2026-11-22 21.50.45",
+  "desc": "围栏内白色双臂机器人工作站",
+  "module": "b",
+  "size": [
+   1400,
+   832
+  ],
+  "kb": 182
+ },
+ {
+  "file": "p-fanuc-hall.jpg",
+  "src": "clipboard-2026-12-05T10-24-40-612Z-1d62aaa7.jpg",
+  "ref": "#14 截屏2026-11-22 21.50.06",
+  "desc": "黄色工业机器人展厅产线",
+  "module": "b",
+  "size": [
+   1400,
+   879
+  ],
+  "kb": 189
+ },
+ {
+  "file": "p-inovance-line.jpg",
+  "src": "clipboard-2026-12-05T10-24-40-613Z-cfe42858.jpg",
+  "ref": "#15 截屏2026-11-22 21.50.28",
+  "desc": "自动化装配设备产线",
+  "module": "a",
+  "size": [
+   1400,
+   846
+  ],
+  "kb": 180
+ },
+ {
+  "file": "p-tour.jpg",
+  "src": "clipboard-2026-12-05T10-24-40-614Z-fc5a9090.jpg",
+  "ref": "#16 截屏2026-11-22 21.50.38",
+  "desc": "参访团在机器人产线前交流",
+  "module": "shared",
+  "size": [
+   1400,
+   890
+  ],
+  "kb": 134
+ },
+ {
+  "file": "p-inovance-work.jpg",
+  "src": "clipboard-2026-12-05T10-24-40-615Z-b914b0d4.jpg",
+  "ref": "#17 截屏2026-11-22 21.50.12",
+  "desc": "设备旁工程师与操作界面",
+  "module": "a",
+  "size": [
+   1400,
+   900
+  ],
+  "kb": 197
+ },
+ {
+  "file": "p-fanuc-arm.jpg",
+  "src": "clipboard-2026-12-05T10-24-40-616Z-9e7f0812.jpg",
+  "ref": "#18 截屏2026-11-22 21.43.04",
+  "desc": "黄色机器人末端执行器与工装",
+  "module": "b",
+  "size": [
+   1400,
+   785
+  ],
+  "kb": 156
+ },
+ {
+  "file": "p-vision.jpg",
+  "src": "clipboard-2026-12-05T10-24-40-615Z-db58756b.jpg",
+  "ref": "#19 截屏2026-11-22 21.50.20",
+  "desc": "光学视觉检测镜头与产线",
+  "module": "a",
+  "size": [
+   1400,
+   855
+  ],
+  "kb": 164
+ },
+ {
+  "file": "p-welding.jpg",
+  "src": "clipboard-2026-12-05T10-24-40-617Z-75d16395.jpg",
+  "ref": "#20 截屏2026-11-23 18.41.49",
+  "desc": "双机器人焊接火花与蓝色龙门",
+  "module": "shared",
+  "size": [
+   1400,
+   929
+  ],
+  "kb": 222
+ },
+ {
+  "file": "p-inspection.jpg",
+  "src": "clipboard-2026-12-05T10-24-40-617Z-ed240546.jpg",
+  "ref": "#21 截屏2026-11-22 21.44.26",
+  "desc": "3D 视觉检测系统与合格品分流",
+  "module": "a",
+  "size": [
+   1400,
+   774
+  ],
+  "kb": 151
+ },
+ {
+  "file": "p-mobile-arm.jpg",
+  "src": " -10.jpg",
+  "ref": "#22",
+  "desc": "移动底盘搭载机械臂",
+  "module": "b",
+  "size": [
+   736,
+   1308
+  ],
+  "kb": 71
+ },
+ {
+  "file": "p-go2.jpg",
+  "src": "宇树 Unitree Go2 语音 AI大模型 机器狗Go2 电子狗 具身智能 伴随 仿生陪伴机器人 四足机器狗 现货-Taobao.jpg",
+  "ref": "#23",
+  "desc": "四足机器狗产品图",
+  "module": "b",
+  "size": [
+   736,
+   736
+  ],
+  "kb": 32
+ },
+ {
+  "file": "p-dog-outdoor.jpg",
+  "src": "AI Robot-hond leert lopen als een echt dier – en doet dat verrassend natuurlijk.jpg",
+  "ref": "#25",
+  "desc": "四足机器狗户外行走",
+  "module": "b",
+  "size": [
+   734,
+   412
+  ],
+  "kb": 43
+ },
+ {
+  "file": "p-humanoid.jpg",
+  "src": "Robot Assembly Line Future_ Cinematic AI Robotics Lab.jpg",
+  "ref": "#26",
+  "desc": "人形机器人在装配工位",
+  "module": "b",
+  "size": [
+   736,
+   1096
+  ],
+  "kb": 110
+ },
+ {
+  "file": "p-picking.jpg",
+  "src": "Robot Optimizing Assembly Workflow for Smart Manufacturing Productivity and Automation.jpg",
+  "ref": "#27",
+  "desc": "白色机械臂分拣纸箱",
+  "module": "b",
+  "size": [
+   736,
+   1104
+  ],
+  "kb": 77
+ },
+ {
+  "file": "hero-hall.jpg",
+  "src": "ImageGen（2026-12-06 生成）",
+  "ref": "#GEN-01",
+  "desc": "夜色智能工厂：右侧成排工业机器人，左侧封闭检测设备与蓝色地面导光带",
+  "module": "home-hero",
+  "size": [
+   1536,
+   760
+  ],
+  "kb": 229
+ },
+ {
+  "file": "p-robot-lab.jpg",
+  "src": "ImageGen（2026-12-06 生成）",
+  "ref": "#GEN-02",
+  "desc": "实验室内站立的人形机器人与身旁四足机器人、后方测试台与机械臂",
+  "module": "home",
+  "size": [
+   1536,
+   826
+  ],
+  "kb": 232
+ },
+ {
+  "file": "p-why-scene.jpg",
+  "src": "ImageGen（2026-12-06 生成）",
+  "ref": "#GEN-03",
+  "desc": "智能工厂产线通道上行走的工程师，两侧是成排工业机器人",
+  "module": "home",
+  "size": [
+   1400,
+   880
+  ],
+  "kb": 199
+ },
+ {
+  "file": "p-why-ecosystem.jpg",
+  "src": "ImageGen（2026-12-06 生成）",
+  "ref": "#GEN-04",
+  "desc": "机器人展厅里成排的工业机械臂、移动机器人与人形机器人",
+  "module": "home",
+  "size": [
+   1400,
+   880
+  ],
+  "kb": 228
+ },
+ {
+  "file": "p-why-workshop.jpg",
+  "src": "ImageGen（2026-12-06 生成）",
+  "ref": "#GEN-05",
+  "desc": "工作坊里围着白板讨论产线流程图的团队",
+  "module": "home",
+  "size": [
+   1400,
+   880
+  ],
+  "kb": 153
+ },
+ {
+  "file": "p-why-connect.jpg",
+  "src": "ImageGen（2026-12-06 生成）",
+  "ref": "#GEN-06",
+  "desc": "工厂现场来访高管与产线工程师握手交流",
+  "module": "home",
+  "size": [
+   1400,
+   880
+  ],
+  "kb": 180
+ },
+ {
+  "file": "p-why-action.jpg",
+  "src": "ImageGen（2026-12-06 生成）",
+  "ref": "#GEN-07",
+  "desc": "桌面上摊开的路线图、方案打印稿与笔记",
+  "module": "home",
+  "size": [
+   1400,
+   880
+  ],
+  "kb": 173
+ },
+ {
+  "file": "eco-hall.jpg",
+  "src": "ImageGen（2026-12-06 生成）",
+  "ref": "#GEN-08",
+  "desc": "俯瞰机器人展厅：成排工业机器人、移动机器人与人形机器人展台与人群",
+  "module": "home",
+  "size": [
+   1600,
+   680
+  ],
+  "kb": 234
+ }
+]

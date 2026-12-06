@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>産業AIの実装：シナリオが先か、モデルが先か｜GO NEXT インサイト</title>
+<meta name="description" content="企業のAIパイロットの約8割は量産に届かない。原因はモデルではなく、2つの決定を下した順序にあることが多い。">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<!-- 正式域名：canonical / og:url / hreflang 均为绝对 URL（SITE 常量统一输出） -->
+<link rel="canonical" href="https://gonextacademy.cn/ja/insights/ai-scene-first/">
+<link rel="alternate" hreflang="zh-CN" href="https://gonextacademy.cn/insights/ai-scene-first/">
+<link rel="alternate" hreflang="en" href="https://gonextacademy.cn/en/insights/ai-scene-first/">
+<link rel="alternate" hreflang="ja" href="https://gonextacademy.cn/ja/insights/ai-scene-first/">
+<link rel="alternate" hreflang="x-default" href="https://gonextacademy.cn/insights/ai-scene-first/">
+<!-- 中文 / 英文 / 日文 / 德文四语互指；x-default 指向中文页。两篇文章暂无德语正文，故不声明 de 版本。 -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:site_name" content="GO NEXT">
+<meta property="og:title" content="産業AIの実装：シナリオが先か、モデルが先か｜GO NEXT インサイト">
+<meta property="og:description" content="企業のAIパイロットの約8割は量産に届かない。原因はモデルではなく、2つの決定を下した順序にあることが多い。">
+<meta property="og:url" content="https://gonextacademy.cn/ja/insights/ai-scene-first/">
+<meta property="og:image" content="https://gonextacademy.cn/assets/img/gonext-logo-white-bg.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="産業AIの実装：シナリオが先か、モデルが先か｜GO NEXT インサイト">
+<meta name="twitter:description" content="企業のAIパイロットの約8割は量産に届かない。原因はモデルではなく、2つの決定を下した順序にあることが多い。">
+<link rel="icon" type="image/png" href="../../../assets/img/favicon.png">
+<link rel="stylesheet" href="../../../assets/css/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"GO NEXT","legalName":"上海煮趣商务咨询有限公司","alternateName":"GO NEXT 製造業AI・ロボティクス産業視察","description":"GO NEXT は中国産業のカスタム視察プログラムを設計します。製造業AIトランスフォーメーション視察と中国ロボティクス産業視察の2プログラムを、企業の実際の課題に沿って構成します。","logo":"../../../assets/img/gonext-logo-white-bg.png"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"/ja/"},{"@type":"ListItem","position":2,"name":"インサイト","item":"/ja/insights/"},{"@type":"ListItem","position":3,"name":"産業AIの実装：シナリオが先か、モデルが先か","item":"https://gonextacademy.cn/ja/insights/ai-scene-first/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"産業AIの実装：シナリオが先か、モデルが先か","alternativeHeadline":"Industrial AI Deployment: Scenario First, or Model First?","description":"企業のAIパイロットの約8割は量産に届かない。原因はモデルではなく、2つの決定を下した順序にあることが多い。","inLanguage":"ja","datePublished":"2026-12-06","dateModified":"2026-12-06","author":{"@type":"Organization","name":"GO NEXT"},"publisher":{"@type":"Organization","name":"GO NEXT"},"mainEntityOfPage":"https://gonextacademy.cn/ja/insights/ai-scene-first/"}</script>
+</head><body class="lang-ja">
+
+<main>
+<header class="site-header">
+<div class="wrap header-in">
+  <a class="brand" href="../../../ja/index.html" aria-label="GO NEXT ホーム"><img src="../../../assets/img/gonext-logo.png" alt="GO NEXT"></a>
+  <nav class="nav" id="mainnav" aria-label="メインナビゲーション"><a href="../../../ja/index.html" class="">ホーム</a>
+<div class="nav-drop" data-drop>
+  <button type="button" class="nav-drop-btn " aria-expanded="false" aria-haspopup="true">プログラム<span class="caret" aria-hidden="true"></span></button>
+  <div class="drop-panel">
+    <a href="../../../ja/manufacturing-ai/index.html"><b>製造業AIトランスフォーメーション視察</b><span>GO NEXT China Future Factory Project</span></a>
+    <a href="../../../ja/robotics/index.html"><b>中国ロボティクス産業視察</b><span>GO NEXT Physical AI &amp; Robotics Project</span></a>
+  </div>
+</div>
+<a href="../../../ja/index.html#why-china">なぜ中国</a>
+<a href="../../../ja/index.html#services">サービス</a>
+<a href="../../../ja/ecosystem/index.html" class="">産業リソース</a>
+<a href="../../../ja/insights/index.html" class="active">インサイト</a>
+<a href="../../../ja/about/index.html" class="">会社概要</a>
+<a href="../../../ja/contact/index.html" class="">お問合せ</a></nav>
+  <div class="header-cta">
+    <span class="lang" role="group" aria-label="言語"><a href="../../../insights/ai-scene-first/index.html" hreflang="zh-CN" lang="zh-CN">中文</a><a href="../../../en/insights/ai-scene-first/index.html" hreflang="en" lang="en">EN</a><b aria-current="true">JP</b><a href="../../../de/insights/index.html" hreflang="de" lang="de">DE</a></span>
+    <a class="btn btn-dark" href="../../../ja/contact/index.html#request-form">課題を相談する<svg viewBox="0 0 16 16" fill="none"><path d="M3 8h9M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  </div>
+  <button class="hamburger" id="hamburger" aria-label="メニューを開く" aria-expanded="false"><span></span></button>
+</div>
+</header>
+<div class="wrap breadcrumb"><a href="../../../ja/index.html">ホーム</a><span>/</span><a href="../../../ja/insights/index.html">インサイト</a><span>/</span>産業AI</div>
+<article class="art"><div class="wrap art-wrap">
+  <span class="art-cat">産業AI</span>
+  <h1>産業AIの実装：シナリオが先か、モデルが先か</h1>
+  <p class="art-cn">Industrial AI Deployment: Scenario First, or Model First?</p>
+  <p class="art-meta">インサイト · 2026年12月 · 約9分</p>
+  <p class="art-dek">企業のAIパイロットの約8割は量産に届かない。原因はモデルではなく、2つの決定を下した順序にあることが多い。</p>
+  <div class="art-body">
+<p>ここ2年、産業AIの議論はある魅力的な前提に支配されてきた。モデルこそが戦略である、という前提だ。正しい基盤モデルを選び、工場のデータでファインチューニングすれば、ユースケースは後からついてくる。営業資料は磨かれ、ベンチマークの数字は立派で、パイロットは本気の勢いで走り出す。</p>
+<p>そしてパイロットは終わる。何も量産に移らない。</p>
+<p>数字はもはや曖昧ではない。RANDとMITの2026年の分析では、企業のAIパイロットの失敗率は80.3%に達し、複数の調査も70〜88%が量産に到達しないという結論で一致している。製造業に限れば、プロジェクトの失敗率は80%前後で推移し、McKinseyの調査は繰り返し、少なくとも70%の製造業が「パイロットの煉獄（pilot purgatory）」に留まっていると指摘してきた。活動は多いのに、損益に意味のある影響が出ていない状態である。10万ドルのパイロットが本番稼働に至るには、さらに30万〜80万ドルが必要になることがあり、ほとんどの発注者はその予算を最初に確保していない。</p>
+<p>したがって問いは、産業AIが機能するか否かではない。なぜこれほど多くが実験室から出られないのか、である。そして答えはたいてい、作業の順序にある。<strong>企業は生産上の課題から始めたのか、それとも、課題を探しているモデルから始めたのか。</strong></p>
+<h2>モデル・ファーストという罠</h2>
+<p>モデル・ファーストは不合理ではない。むしろデューデリジェンスのように感じられる。応用先を決める前に、技術の能力を理解しておく。しかし産業の現場では、この順序は、成功を実際に決めている論理を反転させてしまう。</p>
+<p>モデル・ファーストのプロジェクトは通常、定量化された運用上の課題ではなく、「AIで品質を改善する」「予知保全を構築する」といった広い命題から始まる。課題が精密に定義されていないから、スコープも広くなる。チームは技術的に面白いという理由でユースケースを選び、運用上クリティカルかどうかでは選ばない。成功は検証データの精度や、動くダッシュボードで測られる。不良率の削減、停止の回避、スループットの向上では測られない。</p>
+<p>結果は予測できる。モデルは統制された環境では性能を出すが、業務フローに統合できない。現場のオペレーターは、何をすべきかを定義する場に参加していないため、モデルを信用しない。ROIは投機的なままになる。モデルが解くはずだった課題に、誰も金額を貼っていないからだ。プロジェクトは静かに停滞し、組織は「AIは我々の環境にはまだ成熟していない」と結論づける。</p>
+<p>時間とともに複利で効く構造的なコストもある。2026年初頭の時点で、Global 2000企業の81%が3つ以上のモデルファミリーを運用しており、1年前の68%から増えている。モデルが1つ増えるたびに、それぞれのガバナンスの姿勢、コスト構造、テレメトリの定義が持ち込まれる。79%の企業が過去1年にAI予算を超過し、ベンダーをまたいだ支出の標準単位は存在しない。モデルの増殖は戦略的な選択肢を生むのではなく、運用の分断を生む。企業は、首尾一貫した生産能力ではなく、相互に互換性のない実験の集合体を管理することになる。</p>
+<h2>シナリオ・ファーストとは、実際にどういうことか</h2>
+<p>シナリオ・ファーストは「モデルを避ける」ことではない。課題を、測定可能な事業インパクト、データの準備度、運用上の実現性、封じ込め可能性で順位づけした後に、モデルを選ぶということだ。</p>
+<p>実務的な順位づけの枠組みは4つの軸を持つ。課題の月次コストを、不良・手直し・停止・出荷遅延で定量化できるか。関連するデータがすでに取得されているか。AIの出力を既存の意思決定フローに差し込めるか。スコープを単一のライン、設備、製品ファミリーに閉じ込められるか。いずれかの軸が、具体的な数字か明確な可否で採点できないなら、そのユースケースはまだ準備できていない。デモでモデルがどれほど立派に見えても、関係ない。</p>
+<p>この規律を適用すると、最良の最初のユースケースは、技術的に最も野心的なものではないことが多い。たいていは地味である。検査ステーションの過検出を減らす、重要設備の特定の故障モードを予測する、歩留まりに直接効く1つの工程パラメータを調整する。どれも、速く反復できるほど小さく、価値を証明できるほど測定可能で、プログラム全体を沈めずに失敗できるほど閉じている。</p>
+<p>量産の壁を越えた工場の証拠は、この順序を裏づけている。美的（Midea）の重慶水冷チラー工場は、この分野で初めて端から端までAI化された灯台工場だが、出発点は具体的なボトルネックだった。設計選定に5.3日、溶接サイクルに2.3日、そして一貫しない手作業の品質管理。AIはそれらの特定の制約に適用され、汎用能力として配備されたわけではない。結果は測定可能だった。設計サイクル45%短縮、溶接欠陥12%減、溶接サイクル0.6日への短縮、保全率31%減。BMW瀋陽工場では、AI外観検査が溶接欠陥の認識率を99.98%まで押し上げた。Schneider Electricでは、AI支援の生産計画によって設備稼働率が65%から92%へ上がった。これらの成果はどれも、モデル選定委員会から始まっていない。数字を伴う生産上の課題から始まっている。</p>
+<h2>モデル・ファーストが正しい場合</h2>
+<p>知的誠実さから言えば、モデルから始めることが誤りでないケースも認める必要がある。ただし、その主張者が言うより範囲は狭い。</p>
+<p>モデル・ファーストが正当化できるのは、本物の能力の段階的飛躍が、それまで存在しなかったシナリオを生み出すときである。オープンボキャブラリの推論を持つ基盤モデルは、これまで実現不可能だった産業応用のいくつかを、試すのに十分安くした。特に、従来のコンピュータビジョンやルールベースのシステムが苦戦してきた非構造環境において。そうした場合、モデルの能力がシナリオの定義に先行する。モデルが何をできるかを見ずに、そのシナリオを特定できなかったからだ。</p>
+<p>モデル・ファーストには、プラットフォーム層での役割もある。再利用可能な産業AI基盤——モデルゲートウェイ、可観測性スタック、ガバナンスプレーン——を構築する企業は、モデル中心の投資を正当に行っている。しかしそれはプラットフォーム戦略であり、配備戦略ではない。シナリオに奉仕するものであり、シナリオの代わりにはならない。誤りは、プラットフォーム層のモデル判断を、生産層のユースケースと取り違えることにある。</p>
+<p>この区別が重要になるのは、産業AIが独力で普及する汎用技術ではないからだ。それは、公差と安全境界と因果機構によって統治された物理プロセスへの介入の集合であり、汎用モデルはその機構を理解しない。汎用モデルは産業の文脈で50%を超えるハルシネーション率を示すことがあり、ある自動車部品サプライヤーでは、汎用ビジョンモデルが産業検査の基準を把握できず、誤検出率が20%に跳ね上がった。その誤りは数百万ドルの損失になった。モデルはエンジンかもしれない。だが、そのエンジンが価値を生む方向を向いているかどうかを決めるのは、シナリオである。</p>
+<h2>順序こそが戦略である</h2>
+<p>シナリオ対モデルという議論は二項対立として語られがちだが、本当の洞察は順序にある。<strong>シナリオの選択が統治する決定であり、モデルの選択はその下流の帰結である。</strong></p>
+<p>シナリオから始めた企業も、貧しいモデルを選ぶことはある。しかし、すぐに分かる。生産の指標が教えてくれるからだ。モデルから始めた企業は、優れたモデルを選んでも失敗しうる。成功を判断する運用上の基準を持たないからだ。この非対称性が決定的である。課題が明確に定義されていれば、モデルの誤りは回復できる。モデルが出発点であるとき、課題の誤りは回復できない。</p>
+<p>パイロットの煉獄から抜け出した産業AIプログラムには共通点がある。モデルを前提ではなく、部品として扱っている。課題をコストと実現性で順位づけし、最小の実行可能スコープを選び、測定可能な結果を出し、その後にだけ技術的な野心を広げる。それは洗練度の低いアプローチではない。工場フロアとの接触に耐えるアプローチである。</p>
+<p>問う価値のあるのは「どのモデルを使うべきか」ではない。「どの課題を解けば、次の3つの課題の費用を賄えるか」である。まずそれに答える。そうすれば、モデルの選択は謎ではなくなる。そして、意味を持つようになる。</p>
+  </div>
+  <a class="art-back" href="../../../ja/insights/index.html">← インサイト一覧に戻る</a>
+</div></article>
+<section class="section tight"><div class="wrap">
+<div class="cta-band has-photo">
+  <img class="bg-photo" src="../../../assets/img/photos/p-inspection.jpg" alt="" loading="lazy">
+  <div><h2>いま抱えている問いから始めましょう</h2><p>業界と、判断に迷っている技術選択をお聞かせください。その問いを軸に、現場視察かオンラインでの対話を組みます。</p></div>
+  <div class="act"><a class="btn btn-primary" href="../../../ja/contact/index.html#request-form">課題を相談する<span class="arw"><svg viewBox="0 0 16 16" fill="none"><path d="M3 8h9M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></div>
+</div></div></section>
+</main>
+<footer class="site-footer">
+<div class="wrap">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <img src="../../../assets/img/gonext-logo-reverse.png" alt="GO NEXT">
+      <p>GO NEXT は中国産業のカスタム視察プログラムを設計します。企業が抱える実際の課題を産業現場・専門家の判断・エンジニアリングの実務に持ち込み、社内で検討できる「次の一歩」としてまとめてお返しします。</p>
+    </div>
+    <div class="footer-col"><h4>プログラム</h4>
+      <a href="../../../ja/manufacturing-ai/index.html">製造業AIトランスフォーメーション視察</a>
+      <a href="../../../ja/robotics/index.html">中国ロボティクス産業視察</a>
+      <a href="../../../ja/manufacturing-ai/index.html#route">参考ルートと日程</a>
+    </div>
+    <div class="footer-col"><h4>産業リソースとインサイト</h4>
+      <a href="../../../ja/ecosystem/index.html">産業リソースと専門家ネットワーク</a>
+      <a href="../../../ja/insights/index.html">インサイト</a>
+      <a href="../../../ja/index.html#why-china">なぜ中国で視察するのか</a>
+    </div>
+    <div class="footer-col"><h4>お問い合わせと言語</h4>
+      <a href="../../../ja/contact/index.html">課題を相談する</a>
+      <a href="../../../ja/about/index.html">GO NEXTについて</a>
+      <a href="../../../index.html" hreflang="zh-CN" lang="zh-CN">中文 · 中国語サイト</a>
+      <a href="../../../en/index.html" hreflang="en" lang="en">English · 英語サイト</a>
+      <a href="../../../de/index.html" hreflang="de" lang="de">Deutsch · ドイツ語サイト</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p class="finfo"><span>運営主体：上海煮趣商务咨询有限公司（中国・上海）</span><span>電話：<a href="tel:+8615601904829">+86 15601904829</a></span><span>メール：<a href="mailto:gonextacademy@outlook.com">gonextacademy@outlook.com</a></span></p>
+    <p class="legal">© 2026 GO NEXT. All rights reserved.</p>
+  </div>
+</div>
+</footer>
+<script src="../../../assets/js/site.js"></script>
+</body>
+</html>

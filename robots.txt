@@ -1,0 +1,6 @@
+# GO NEXT robots.txt · https://gonextacademy.cn
+User-agent: *
+Allow: /
+Disallow: /_build/
+
+Sitemap: https://gonextacademy.cn/sitemap.xml

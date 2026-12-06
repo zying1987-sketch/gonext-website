@@ -1,0 +1,2 @@
+# www 统一跳到裸域（Cloudflare Pages 生效）
+https://www.gonextacademy.cn/*  https://gonextacademy.cn/:splat  301!

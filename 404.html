@@ -5,22 +5,48 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>页面不存在 · GO NEXT</title>
 <meta name="robots" content="noindex,follow">
-<link rel="icon" type="image/png" href="/assets/img/favicon.png">
-<link rel="stylesheet" href="/assets/css/site.css">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:#14191D;font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",-apple-system,Segoe UI,Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{width:100%;max-width:1200px;margin:0 auto;padding:0 28px}
+.e404-top{padding:26px 0 0}
+.e404-top img{height:26px;width:auto;display:block}
+.e404{min-height:calc(100vh - 60px);display:flex;flex-direction:column;justify-content:center;padding:24px 0 72px;align-items:flex-start}
+.e404-code{font-size:12.5px;letter-spacing:.22em;font-weight:700;color:#F59200;margin:0 0 18px}
+.e404 h1{font-size:38px;line-height:1.25;margin:0 0 18px;font-weight:700}
+.e404 h1 .soft{color:#7A8698}
+.e404-lead{font-size:16.5px;line-height:1.85;color:#47525F;max-width:620px;margin:0 0 30px}
+.e404-act{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:34px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:52px;padding:0 22px;border-radius:999px;font-size:15.5px;font-weight:700;border:1.5px solid transparent;text-decoration:none;white-space:nowrap;transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:#F59200;color:#1B1200;border-color:#F59200}
+.btn-primary:hover{box-shadow:0 10px 24px rgba(245,160,0,.28)}
+.btn-ghost{background:transparent;color:#011F4F;border-color:#C9D2E0}
+.btn-ghost:hover{border-color:#011F4F;background:#F7F9FC}
+.e404-lang,.e404-contact{font-size:14.5px;color:#7A8698;margin:0 0 10px}
+.e404-lang a,.e404-contact a{color:#011F4F;text-decoration:none;border-bottom:1px solid rgba(1,31,79,.25);padding-bottom:1px}
+.e404-lang a:hover,.e404-contact a:hover{color:#F59200;border-bottom-color:#F59200}
+@media (max-width:640px){.e404{padding:72px 0 56px}.e404 h1{font-size:28px}.e404-act{flex-direction:column;align-items:stretch}}
+</style>
 </head>
 <body>
-<header class="e404-top"><div class="wrap"><a href="/"><img src="/assets/img/gonext-logo.png" alt="GO NEXT"></a></div></header>
+<header class="e404-top"><div class="wrap"><a href="/" data-root="/"><img src="/assets/img/gonext-logo.png" data-root="/assets/img/gonext-logo.png" alt="GO NEXT"></a></div></header>
 <main class="wrap e404">
   <p class="e404-code">ERROR 404</p>
   <h1>这一页不在了，<br><span class="soft">但方向还在。</span></h1>
   <p class="e404-lead">链接可能已经调整，或者地址输错了一个字。你可以回到首页，也可以直接进入两个研学方向。</p>
   <div class="e404-act">
-    <a class="btn btn-primary" href="/">回到首页</a>
-    <a class="btn btn-ghost" href="/manufacturing-ai/">制造业AI转型研学</a>
-    <a class="btn btn-ghost" href="/robotics/">中国机器人产业研学</a>
+    <a class="btn btn-primary" href="/" data-root="/">回到首页</a>
+    <a class="btn btn-ghost" href="/manufacturing-ai/" data-root="/manufacturing-ai/">制造业AI转型研学</a>
+    <a class="btn btn-ghost" href="/robotics/" data-root="/robotics/">中国机器人产业研学</a>
   </div>
-  <p class="e404-lang">Other languages: <a href="/en/">English</a> · <a href="/ja/">日本語</a> · <a href="/de/">Deutsch</a></p>
+  <p class="e404-lang">Other languages: <a href="/en/" data-root="/en/">English</a> · <a href="/ja/" data-root="/ja/">日本語</a> · <a href="/de/" data-root="/de/">Deutsch</a></p>
   <p class="e404-contact">联系：<a href="mailto:gonextacademy@outlook.com">gonextacademy@outlook.com</a>　·　<a href="tel:+8615601904829">+86 15601904829</a></p>
 </main>
+<script>
+/* 托管在子路径（如 GitHub Pages 的 /gonext-website/）时，把根绝对链接自动补上前缀 */
+(function(){var m=location.pathname.match(/^(\/[^\/]+\/)(?=en\/|ja\/|de\/|manufacturing-ai\/|robotics\/|ecosystem\/|insights\/|about\/|contact\/|assets\/|$)/);
+if(!m)return;var pre=m[1];document.querySelectorAll('[data-root]').forEach(function(el){var t=el.getAttribute('data-root');if(el.tagName==='IMG'){el.src=pre+t.replace(/^\//,'');}else{el.href=pre+t.replace(/^\//,'');}});})();
+</script>
 </body>
 </html>

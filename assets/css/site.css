@@ -339,6 +339,7 @@ a:hover .circle-btn svg{stroke:#1B1200}
 .footer-bottom p{font-size:14px;color:#8FA3C2;line-height:1.8;max-width:820px}
 .footer-bottom p:first-child{max-width:none;flex:1 1 auto}
 .footer-bottom .legal{font-size:14px;color:#8FA3C2;margin-left:auto;text-align:right}
+.footer-bottom .finfo>span{display:inline-block}
 .footer-bottom .finfo>span+span::before{content:"　·　";color:#5F7290}
 .footer-bottom a{color:#CFDAEA;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.22);
   padding-bottom:1px;transition:color .2s,border-color .2s;white-space:nowrap}
@@ -1109,7 +1110,7 @@ a:hover .circle-btn svg{stroke:#1B1200}
     linear-gradient(94deg,rgba(1,15,36,.95) 0%,rgba(1,17,41,.86) 30%,rgba(1,18,44,.5) 56%,rgba(1,18,44,.12) 78%,rgba(1,18,44,.04) 100%),
     linear-gradient(180deg,rgba(1,12,30,.55) 0%,rgba(1,12,30,0) 34%,rgba(1,12,30,.28) 100%)}
 .hc-in{position:relative;z-index:2;color:#fff;padding-top:104px;padding-bottom:96px;padding-left:28px;padding-right:28px}
-.hc-brand{font-size:clamp(48px,7.2vw,123px);line-height:.96;letter-spacing:-.045em;
+.hc-brand{font-size:clamp(36px,5.4vw,92px);line-height:.96;letter-spacing:-.045em;
   font-weight:800;color:#fff;margin:0}
 .hc-brand span{font-weight:250;color:#DDE6F4;letter-spacing:-.04em}
 .hc-tag{margin:30px 0 0;font-size:clamp(11px,1.02vw,16px);line-height:2.1;
@@ -1289,22 +1290,22 @@ a:hover .circle-btn svg{stroke:#1B1200}
    ============================================================ */
 
 /* ---- 1. 首屏：logo 与 Academy 同高、同字重 ---- */
-.hc-brand{--fs:clamp(40px,5.2vw,76px);gap:22px}
+.hc-brand{--fs:clamp(30px,3.9vw,57px);gap:18px}
 /* logo 图内字高只占图高 46.8%，Academy 大写高约 0.715em：
    让两者视觉等高 → logo 高度 = 字号 × 1.585（实测校准） */
 .hc-logo{height:calc(var(--fs) * 1.585);width:auto}
 .hc-acad{font-size:var(--fs);font-weight:800;line-height:1;letter-spacing:-.038em;color:#fff}
-.hc-tag{font-weight:700;font-size:clamp(13.5px,1.55vw,22.5px);line-height:2.05;letter-spacing:.14em;color:#EAF0FA}
-.hc-line{font-size:clamp(17px,2.15vw,30.5px);font-weight:700;line-height:1.6;letter-spacing:-.3px;max-width:960px}
+.hc-tag{font-weight:700;font-size:clamp(11px,1.2vw,17px);line-height:2.05;letter-spacing:.14em;color:#EAF0FA}
+.hc-line{font-size:clamp(13.5px,1.65vw,23px);font-weight:700;line-height:1.6;letter-spacing:-.3px;max-width:960px}
 @media (max-width:900px){
-  .hc-brand{--fs:clamp(30px,5.6vw,44px);gap:14px}
-  .hc-line{font-size:20px;max-width:none}
-  .hc-tag{font-size:17px;letter-spacing:.14em}
+  .hc-brand{--fs:clamp(24px,4.2vw,33px);gap:12px}
+  .hc-line{font-size:15.5px;max-width:none}
+  .hc-tag{font-size:13px;letter-spacing:.14em}
 }
 @media (max-width:560px){
-  .hc-brand{--fs:27px;gap:9px}
-  .hc-line{font-size:19px}
-  .hc-tag{font-size:15.5px}
+  .hc-brand{--fs:21px;gap:8px}
+  .hc-line{font-size:15px}
+  .hc-tag{font-size:12.5px}
 }
 
 /* ---- 2. 板块缩略导航（汇川式） ---- */
@@ -1973,7 +1974,7 @@ body.lang-ja .rt .en,body.lang-ja .wk-item .en,body.lang-ja .lecture .en{letter-
 body.lang-ja .btn{letter-spacing:0;line-height:1.4}
 body.lang-ja .btn-primary,body.lang-ja .btn-dark,body.lang-ja .btn-ghost,
 body.lang-ja .btn-on-dark,body.lang-ja .hero-cta{white-space:nowrap}
-body.lang-ja .hc-tag{font-size:clamp(20px,2.3vw,29px);line-height:1.5}
+body.lang-ja .hc-tag{font-size:clamp(15px,1.75vw,22px);line-height:1.5}
 body.lang-ja .wstats-sum,body.lang-ja .svc-note,body.lang-ja .note-line{line-height:1.9}
 body.lang-ja .eg-item b{letter-spacing:0}
 body.lang-ja .eg-item span{line-height:1.75}
@@ -2022,7 +2023,7 @@ body.lang-de .btn{letter-spacing:0;line-height:1.35}
   body.lang-de .btn-primary,body.lang-de .btn-dark,body.lang-de .btn-ghost,
   body.lang-de .btn-on-dark,body.lang-de .hero-cta{white-space:nowrap}
 }
-body.lang-de .hc-tag{font-size:clamp(19px,2.15vw,27px);line-height:1.42}
+body.lang-de .hc-tag{font-size:clamp(14.5px,1.62vw,20.5px);line-height:1.42}
 body.lang-de .wstats-sum,body.lang-de .svc-note,body.lang-de .note-line{line-height:1.85}
 body.lang-de .wst-name{line-height:1.4}
 body.lang-de .val-txt h3{font-size:18.5px;line-height:1.42;min-height:2.9em}

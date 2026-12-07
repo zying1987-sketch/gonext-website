@@ -1,6 +1,7 @@
 # 构建与部署中间产物（不入库）
 _build/
 _deploy/
+_site/
 *.zip
 _pr.html
 

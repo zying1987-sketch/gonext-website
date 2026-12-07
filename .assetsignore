@@ -1,6 +1,0 @@
-.gitignore
-README.md
-wrangler.jsonc
-.nojekyll
-*.md
-_build/**

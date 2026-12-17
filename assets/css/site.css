@@ -1941,6 +1941,13 @@ a:hover .circle-btn svg{stroke:#1B1200}
   letter-spacing:-.5px;margin-top:44px}
 .art-body strong{color:var(--navy);font-weight:800}
 .art-body em{font-style:italic}
+/* ---- 长文正文：三阶段表格与列表 ---- */
+.art-body .art-table{width:100%;border-collapse:collapse;margin-top:28px;font-size:15.5px;line-height:1.7}
+.art-body .art-table th,.art-body .art-table td{border:1px solid #DCE3EC;padding:13px 16px;text-align:left;vertical-align:top}
+.art-body .art-table th{background:#F4F7FB;color:var(--navy);font-weight:800}
+.art-body .art-table td{color:#39424F}
+.art-body .art-list{margin-top:20px;padding-left:22px}
+.art-body .art-list li{font-size:17px;line-height:1.9;color:#39424F;margin-top:6px}
 .art-back{display:inline-block;margin-top:46px;font-size:14.5px;font-weight:700;
   color:var(--navy);text-decoration:none}
 .art-back:hover{color:var(--orange)}
@@ -1949,6 +1956,9 @@ a:hover .circle-btn svg{stroke:#1B1200}
   .art-body p{font-size:16px;line-height:1.85}
   .art-body h2{font-size:19.5px;margin-top:34px}
   .art-dek{font-size:16px}
+  .art-body .art-table{display:block;overflow-x:auto;white-space:nowrap;font-size:14.5px}
+  .art-body .art-table th,.art-body .art-table td{padding:10px 12px}
+  .art-body .art-list li{font-size:16px}
 }
 .ins-go .arw{width:18px;height:18px;display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto}
 .ins-go svg{width:15px;height:15px}
